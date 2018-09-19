@@ -23,4 +23,4 @@ todo
 
 # Miscellaneous
 
-![test](https://user-images.githubusercontent.com/32957434/45739241-c6683d00-bbf2-11e8-954d-ef3d0d5e315f.png)
+![Presentation from Patrick Widmer, 18.09.2018 - Chur](https://user-images.githubusercontent.com/32957434/45739241-c6683d00-bbf2-11e8-954d-ef3d0d5e315f.png)
