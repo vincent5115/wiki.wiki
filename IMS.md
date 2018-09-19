@@ -9,6 +9,13 @@ Sources :
 
 
 # Equipments
+## SBG
+## CSCF
+## IPWorks
+## MTAS
+## HSS
+## HLS
+## CUDB
 
 # Protocols
 
