@@ -4,6 +4,7 @@ This document contains a descriptin of the IMS equipments, protocols, interfaces
 
 Sources : 
 * Book : Réseaux IP de prochaine génération NGN - IMS - TISPAN
+* Internet
 * Personal Knowledge
 
 
