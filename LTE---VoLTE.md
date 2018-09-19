@@ -1,0 +1,1 @@
+This document contains some informations about LTE and VoLTE.
